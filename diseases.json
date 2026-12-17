@@ -1,0 +1,47 @@
+{
+ "Pepper,_bell___Bacterial_spot": {
+  "name": "Pepper: bacterial spot",
+  "symptoms": "Small dark, greasy-looking spots; leaves yellow and drop.",
+  "prevention": "Use clean seed, avoid overhead watering and do not handle wet plants."
+ },
+ "Pepper,_bell___healthy": {
+  "name": "Pepper: healthy",
+  "symptoms": "No visible spots, wilting or discolouration.",
+  "prevention": "Keep checking weekly, water at the base and avoid overcrowding."
+ },
+ "Potato___Early_blight": {
+  "name": "Potato: early blight",
+  "symptoms": "Dark spots with target-like rings, usually on older leaves first.",
+  "prevention": "Remove infected leaves, rotate crops, water at the base, and ask an expert about a suitable fungicide."
+ },
+ "Potato___Late_blight": {
+  "name": "Potato: late blight",
+  "symptoms": "Water-soaked patches that turn brown quickly, sometimes with white growth underneath.",
+  "prevention": "Remove and destroy infected plants, keep foliage dry, improve spacing, and consult an expert quickly."
+ },
+ "Potato___healthy": {
+  "name": "Potato: healthy",
+  "symptoms": "No visible spots, wilting or discolouration.",
+  "prevention": "Keep checking weekly, water at the base and avoid overcrowding."
+ },
+ "Tomato___Early_blight": {
+  "name": "Tomato: early blight",
+  "symptoms": "Dark spots with target-like rings, usually on older leaves first.",
+  "prevention": "Remove infected leaves, rotate crops, water at the base, and ask an expert about a suitable fungicide."
+ },
+ "Tomato___Late_blight": {
+  "name": "Tomato: late blight",
+  "symptoms": "Water-soaked patches that turn brown quickly, sometimes with white growth underneath.",
+  "prevention": "Remove and destroy infected plants, keep foliage dry, improve spacing, and consult an expert quickly."
+ },
+ "Tomato___Leaf_Mold": {
+  "name": "Tomato: leaf mold",
+  "symptoms": "Pale yellow patches on top, olive-brown fuzz underneath.",
+  "prevention": "Lower humidity, ventilate well and remove affected leaves."
+ },
+ "Tomato___healthy": {
+  "name": "Tomato: healthy",
+  "symptoms": "No visible spots, wilting or discolouration.",
+  "prevention": "Keep checking weekly, water at the base and avoid overcrowding."
+ }
+}
